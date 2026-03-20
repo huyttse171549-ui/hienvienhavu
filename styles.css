@@ -1,0 +1,62 @@
+/* Step 3: Định dạng thẻ body - Phông chữ và kích thước toàn trang */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Step 4: Định dạng header - Màu nền */
+header {
+    background-color: #f8f9fa; /* Màu xám nhạt */
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Step 5: Định dạng nav - Màu nền thanh menu */
+nav {
+    background-color: #2c3e50; /* Màu xanh đen sang trọng */
+    padding: 10px;
+}
+
+/* Step 6: Định dạng main - Màu nền và kích thước chữ nội dung */
+main {
+    background-color: #ffffff;
+    font-size: 20px;
+    padding: 40px;
+    min-height: 300px;
+}
+
+/* Step 7: Định dạng footer - Màu nền chân trang */
+footer {
+    background-color: #ecf0f1;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Step 8: Định dạng li - Biến danh sách thành hàng ngang (QUAN TRỌNG) */
+li {
+    display: inline-block; /* Đưa các mục lên cùng một hàng */
+    width: 150px;          /* Độ rộng cố định theo yêu cầu */
+    text-align: center;
+}
+
+/* Step 9: Định dạng h1 - Căn lề, phông chữ và màu sắc */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #2980b9; /* Màu xanh dương */
+}
+
+/* Step 10: Định dạng thẻ p - Khoảng cách dòng */
+p {
+    line-height: 1.8; /* Giúp văn bản thông thoáng, dễ đọc */
+    color: #34495e;
+}
+
+/* Bổ sung để menu dễ nhìn hơn */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
